@@ -195,8 +195,9 @@ ul { list-style: none; }
 .footer__credit { opacity: 0.6; font-size: 0.85rem; margin-top: 0.5rem; }
 
 /* ===== Reveal animation ===== */
-.reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease, transform 0.6s ease; }
-.reveal.visible { opacity: 1; transform: translateY(0); }
+/* Le contenu reste visible par défaut ; l'animation ne s'active que si JS confirme le support */
+.js-reveal .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.js-reveal .reveal.visible { opacity: 1; transform: translateY(0); }
 
 /* ===== Responsive ===== */
 @media (max-width: 900px) {

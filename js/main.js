@@ -41,18 +41,21 @@ document.querySelectorAll('.nav__link').forEach(link =>
 );
 
 // ===== Animation au scroll (reveal) =====
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
-      observer.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.15 });
+// On active le mode reveal uniquement si IntersectionObserver est supporté
+if ('IntersectionObserver' in window) {
+  document.documentElement.classList.add('js-reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
 
-// Applique reveal aux sections clés
-document.querySelectorAll('.value, .product-card, .about__content, .about__image, .hours__card, .section__title, .section__subtitle')
-  .forEach(el => { el.classList.add('reveal'); observer.observe(el); });
+  document.querySelectorAll('.value, .product-card, .about__content, .about__image, .hours__card, .section__title, .section__subtitle')
+    .forEach(el => { el.classList.add('reveal'); observer.observe(el); });
+}
 
 // ===== Formulaire de contact (simulation) =====
 const form = document.getElementById('contact-form');
