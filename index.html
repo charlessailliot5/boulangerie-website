@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="La Mie Dorée - Boulangerie artisanale depuis 1987. Pains, viennoiseries et pâtisseries faits maison chaque jour." />
+  <title>La Mie Dorée — Boulangerie Artisanale</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#accueil" class="nav__logo">
+        <span class="nav__logo-icon">🥖</span>
+        <span class="nav__logo-text">La Mie Dorée</span>
+      </a>
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#accueil" class="nav__link">Accueil</a></li>
+        <li><a href="#produits" class="nav__link">Nos Produits</a></li>
+        <li><a href="#apropos" class="nav__link">À Propos</a></li>
+        <li><a href="#horaires" class="nav__link">Horaires</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="accueil">
+    <div class="hero__overlay"></div>
+    <div class="hero__content container">
+      <p class="hero__tagline">Artisan boulanger depuis 1987</p>
+      <h1 class="hero__title">Le goût du pain<br />fait maison</h1>
+      <p class="hero__text">Chaque matin, nous pétrissons, façonnons et cuisons nos pains au levain naturel, nos viennoiseries pur beurre et nos pâtisseries gourmandes.</p>
+      <div class="hero__buttons">
+        <a href="#produits" class="btn btn--primary">Découvrir nos produits</a>
+        <a href="#contact" class="btn btn--ghost">Nous trouver</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bandeau valeurs -->
+  <section class="values">
+    <div class="container values__grid">
+      <div class="value">
+        <span class="value__icon">🌾</span>
+        <h3>Farines locales</h3>
+        <p>Sélectionnées chez des meuniers de la région.</p>
+      </div>
+      <div class="value">
+        <span class="value__icon">🔥</span>
+        <h3>Four à bois</h3>
+        <p>Cuisson traditionnelle pour une croûte parfaite.</p>
+      </div>
+      <div class="value">
+        <span class="value__icon">⏰</span>
+        <h3>Frais chaque jour</h3>
+        <p>Fournée du matin, sans conservateurs.</p>
+      </div>
+      <div class="value">
+        <span class="value__icon">❤️</span>
+        <h3>Fait avec passion</h3>
+        <p>Le savoir-faire d'une famille d'artisans.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Produits -->
+  <section class="products section" id="produits">
+    <div class="container">
+      <p class="section__subtitle">Notre sélection</p>
+      <h2 class="section__title">Nos Produits</h2>
+      <div class="products__grid" id="products-grid">
+        <!-- injecté par JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- À propos -->
+  <section class="about section" id="apropos">
+    <div class="container about__wrapper">
+      <div class="about__image">
+        <div class="about__image-box">🥐</div>
+      </div>
+      <div class="about__content">
+        <p class="section__subtitle">Notre histoire</p>
+        <h2 class="section__title">Une passion familiale</h2>
+        <p>Depuis 1987, la famille Dubois perpétue l'art de la boulangerie française. Tout a commencé avec Henri, qui ouvrit cette petite échoppe avec une idée simple : faire du bon pain, comme autrefois.</p>
+        <p>Aujourd'hui, c'est toute une équipe qui se lève avant l'aube pour vous offrir des produits authentiques, élaborés avec des ingrédients nobles et beaucoup d'amour.</p>
+        <div class="about__stats">
+          <div class="stat"><span class="stat__num">37</span><span class="stat__label">ans d'expérience</span></div>
+          <div class="stat"><span class="stat__num">25+</span><span class="stat__label">produits maison</span></div>
+          <div class="stat"><span class="stat__num">100%</span><span class="stat__label">artisanal</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Horaires -->
+  <section class="hours section" id="horaires">
+    <div class="container">
+      <p class="section__subtitle">Venez nous voir</p>
+      <h2 class="section__title">Horaires d'ouverture</h2>
+      <div class="hours__card">
+        <ul class="hours__list">
+          <li><span>Lundi</span><span class="hours__closed">Fermé</span></li>
+          <li><span>Mardi</span><span>6h30 – 19h30</span></li>
+          <li><span>Mercredi</span><span>6h30 – 19h30</span></li>
+          <li><span>Jeudi</span><span>6h30 – 19h30</span></li>
+          <li><span>Vendredi</span><span>6h30 – 19h30</span></li>
+          <li><span>Samedi</span><span>6h30 – 19h30</span></li>
+          <li><span>Dimanche</span><span>7h00 – 13h00</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact section" id="contact">
+    <div class="container contact__wrapper">
+      <div class="contact__info">
+        <p class="section__subtitle">Contact</p>
+        <h2 class="section__title">Passez nous voir</h2>
+        <ul class="contact__list">
+          <li><span class="contact__icon">📍</span> 12 rue des Boulangers, 62000 Arras</li>
+          <li><span class="contact__icon">📞</span> 03 21 00 00 00</li>
+          <li><span class="contact__icon">✉️</span> contact@lamiedoree.fr</li>
+        </ul>
+        <div class="contact__socials">
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="Instagram">Instagram</a>
+        </div>
+      </div>
+      <form class="contact__form" id="contact-form">
+        <div class="form__group">
+          <input type="text" id="name" required placeholder=" " />
+          <label for="name">Votre nom</label>
+        </div>
+        <div class="form__group">
+          <input type="email" id="email" required placeholder=" " />
+          <label for="email">Votre email</label>
+        </div>
+        <div class="form__group">
+          <textarea id="message" rows="4" required placeholder=" "></textarea>
+          <label for="message">Votre message</label>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Envoyer</button>
+        <p class="form__feedback" id="form-feedback"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__wrapper">
+      <p class="footer__logo">🥖 La Mie Dorée</p>
+      <p>© 2026 La Mie Dorée — Boulangerie artisanale. Tous droits réservés.</p>
+      <p class="footer__credit">Site vitrine de démonstration.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
